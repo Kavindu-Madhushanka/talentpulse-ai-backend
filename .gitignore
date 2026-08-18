@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# ML Models
+models/*.pkl
+
+# Environment variables
+.env
